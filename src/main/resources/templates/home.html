@@ -1,0 +1,5 @@
+<h2>Places</h2>
+<div th:each="p : ${places}">
+    <h3 th:text="${p.name}"></h3>
+    <p th:text="${p.category}"></p>
+</div>
