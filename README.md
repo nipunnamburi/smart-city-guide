@@ -1,5 +1,7 @@
 # 🌐 Hyderabad Smart City Guide & IoT Dashboard
 
+**Live Demo**: [https://smart-city-guide.vercel.app/](https://smart-city-guide.vercel.app/)
+
 Hyderabad Smart City Guide is a premium, single-screen viewport GIS dashboard and travel planner designed to monitor urban parameters, evaluate transport pathways, and generate low-pollution tourist itineraries in Hyderabad, India.
 
 ---
